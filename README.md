@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-**Snickers** It's my cat 🐱, and also the soul of this GitHub
 <p align="left">
   <img src="https://github.com/0xSnickers/0xsnickers-website/blob/main/public/images/cat2.png" width="300" alt="My cat Snickers">
 </p>
@@ -9,9 +8,8 @@
 
 ### 👨‍💻 About Me
 
-- 👨‍💻 Front-end developer currently leveling up to full-stack.
-- 🌱 Currently learning on **Solidity** and **Solana** smart contract development.
-- 💡 All accumulation is building strength for the future.
+- 👨‍💻 炼气一层全栈开发.
+- 💡 所有的积累都是为了未来积蓄力量.
 
 ---
 
@@ -27,7 +25,7 @@
 ### 📫 Contact Me
 
 - **Website**: <a href="https://0xsnickers.lol" target="_blank" rel="noopener noreferrer">0xsnickers.lol</a>
-- **X / Twitter**: <a href="https://x.com/0x_snickers" target="_blank" rel="noopener noreferrer">士力架🔶Snickers</a>
-- **Telegram**: <a href="https://t.me/hi_snickers_lol" target="_blank" rel="noopener noreferrer">士力架🔶Snickers</a>
+- **X / Twitter**: <a href="https://x.com/yy_huaqiufeng" target="_blank" rel="noopener noreferrer">一叶画秋风</a>
+- **Telegram**: <a href="https://t.me/hi_snickers_lol" target="_blank" rel="noopener noreferrer">一叶画秋风</a>
 - **Email**: [jaystephen1997@gmail.com](mailto:jaystephen1997@gmail.com)
 
