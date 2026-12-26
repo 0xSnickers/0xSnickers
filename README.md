@@ -24,7 +24,7 @@
 
 ### 📫 Contact Me
 
-- **Website**: <a href="https://0xsnickers.lol" target="_blank" rel="noopener noreferrer">0xsnickers.lol</a>
+
 - **X / Twitter**: <a href="https://x.com/yy_huaqiufeng" target="_blank" rel="noopener noreferrer">一叶画秋风</a>
 - **Telegram**: <a href="https://t.me/hi_snickers_lol" target="_blank" rel="noopener noreferrer">一叶画秋风</a>
 - **Email**: [jaystephen1997@gmail.com](mailto:jaystephen1997@gmail.com)
